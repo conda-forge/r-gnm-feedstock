@@ -3,7 +3,7 @@
 
 package:
   name: r-gnm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 44d94ef3785cf8a070a1d816698e5ec726b506bbc6b73c18e661d6a64dfdf845
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
